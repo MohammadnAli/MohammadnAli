@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Mohammad Ali 👋
 
-<!--
-**MohammadnAli/MohammadnAli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering student (5th year)
+💻 Passionate about AI & Machine Learning
+🌍 Based in Syria | Planning to pursue Master's in Italy
+📚 Currently learning: Python for Everybody - University of Michigan
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- Python (beginner)
+- Data Structures & Algorithms
+- C/C++ (from university)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Goals
+- Master's degree in AI/Machine Learning in Italy
+- Specialize in Deep Learning or Data Science
+
+## 📫 Contact
+Open to connect with fellow developers and researchers!
